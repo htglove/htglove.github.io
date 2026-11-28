@@ -399,6 +399,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c034_galaxy-zflip8-price",
+      "keyword": "갤럭시z플립8 가격",
+      "type": "가격",
+      "model": "갤럭시z플립8",
+      "created": "2026-11-29",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c035_iphone-18-pro-usim",
+      "keyword": "아이폰18프로 유심기변",
+      "type": "유심기변",
+      "model": "아이폰18프로",
+      "created": "2026-11-29",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c036_galaxy-call-recording",
+      "keyword": "갤럭시 통화 녹음 방법",
+      "type": "안드로이드",
+      "model": "",
+      "created": "2026-11-29",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
