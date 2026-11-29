@@ -435,6 +435,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c037_iphone-18-price",
+      "keyword": "아이폰18 가격",
+      "type": "출시예정_가격",
+      "model": "아이폰18",
+      "created": "2026-11-30",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c038_galaxy-s26-usim",
+      "keyword": "갤럭시s26 유심기변",
+      "type": "유심기변",
+      "model": "갤럭시s26",
+      "created": "2026-11-30",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c039_ios-27-2-update",
+      "keyword": "iOS 27.2 업데이트",
+      "type": "iOS",
+      "model": "",
+      "created": "2026-11-30",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
