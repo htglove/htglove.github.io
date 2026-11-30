@@ -471,6 +471,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c040_iphone-air-price",
+      "keyword": "아이폰에어 가격",
+      "type": "가격",
+      "model": "아이폰에어",
+      "created": "2026-12-01",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c041_galaxy-s26-ultra-vs-iphone-18-pro-max",
+      "keyword": "갤럭시s26울트라 vs 아이폰18프로맥스",
+      "type": "비교",
+      "model": "갤럭시s26울트라",
+      "created": "2026-12-01",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c042_windows11-update-pause",
+      "keyword": "윈도우11 업데이트 끄기",
+      "type": "윈도우",
+      "model": "",
+      "created": "2026-12-01",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
