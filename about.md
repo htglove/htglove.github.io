@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 올댓폰 소개
+description: "올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페입니다. 인증 시세표 기준과 택배 공동구매 방식을 소개합니다."
 permalink: /about/
 ---
 # 올댓폰 소개

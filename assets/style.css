@@ -29,3 +29,4 @@ nav a:hover{color:var(--accent)}
 .chips a{display:inline-block;margin:0 8px 8px 0;padding:2px 12px;border:1px solid var(--line);border-radius:99px;font-size:15px;text-decoration:none;color:var(--fg)}
 .notice{color:var(--muted);font-size:14px}
 .section-title{font-size:20px;margin-top:36px;display:flex;justify-content:space-between;align-items:baseline}.section-title a{font-size:14px;font-weight:400}
+.cover{display:block;width:100%;height:auto;border-radius:12px;margin:18px 0}
