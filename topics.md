@@ -26,3 +26,4 @@
 - [x] 휴대폰 가격이 매장마다·날마다 다른 이유와 구매 타이밍 (slug: phone-price-change)
 - [x] 가족결합 할인 조건 변화와 유지·해지 판단법 (slug: family-bundle-discount)
 - [x] 중고폰 살 때 확인할 것: IMEI 분실·도난 조회와 계정 잠금 (slug: used-phone-buying-checklist)
+- [x] 휴대폰 배터리 교체 시기와 비용, 교체 vs 새 폰 판단법 (slug: phone-battery-replacement)
