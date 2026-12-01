@@ -507,6 +507,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c043_galaxy-s27-preorder",
+      "keyword": "갤럭시s27 사전예약",
+      "type": "출시예정_사전예약",
+      "model": "갤럭시s27",
+      "created": "2026-12-02",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c044_iphone-17-spec",
+      "keyword": "아이폰17 스펙",
+      "type": "스펙",
+      "model": "아이폰17",
+      "created": "2026-12-02",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c045_optimal-plan-notice",
+      "keyword": "최적요금제 안내",
+      "type": "IT뉴스",
+      "model": "",
+      "created": "2026-12-02",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
