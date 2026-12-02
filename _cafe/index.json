@@ -543,6 +543,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c046_galaxy-s26-plus-price",
+      "keyword": "갤럭시s26+ 가격",
+      "type": "가격",
+      "model": "갤럭시s26+",
+      "created": "2026-12-03",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c047_iphone-18-pro-unlocked",
+      "keyword": "아이폰18프로 자급제",
+      "type": "자급제",
+      "model": "아이폰18프로",
+      "created": "2026-12-03",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c048_kakaotalk-multiple-notices",
+      "keyword": "카카오톡 공지 여러개",
+      "type": "카톡꿀팁",
+      "model": "",
+      "created": "2026-12-03",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
