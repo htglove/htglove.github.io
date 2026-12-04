@@ -6,7 +6,7 @@
 - [x] 부산 (busan)
 - [x] 대구 (daegu)
 - [x] 인천 (incheon)
-- [ ] 대전 (daejeon)
+- [x] 대전 (daejeon)
 - [ ] 광주 (gwangju)
 - [ ] 울산 (ulsan)
 - [ ] 창원 (changwon)
