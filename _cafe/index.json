@@ -651,6 +651,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c055_galaxy-s27-ultra-price",
+      "keyword": "갤럭시s27울트라 가격",
+      "type": "출시예정_가격",
+      "model": "갤럭시s27울트라",
+      "created": "2026-12-06",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c056_iphone-air-spec",
+      "keyword": "아이폰에어 스펙",
+      "type": "스펙",
+      "model": "아이폰에어",
+      "created": "2026-12-06",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c057_windows11-startup-apps",
+      "keyword": "윈도우11 시작프로그램 끄기",
+      "type": "윈도우",
+      "model": "",
+      "created": "2026-12-06",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
