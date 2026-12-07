@@ -29,3 +29,4 @@
 - [x] 휴대폰 배터리 교체 시기와 비용, 교체 vs 새 폰 판단법 (slug: phone-battery-replacement)
 - [x] 휴대폰 개통 철회 기간과 조건: 통화품질·할부 철회·온라인 반품 (slug: phone-activation-cancel)
 - [x] 휴대폰 할부 이자(할부수수료 연 5.9%) 계산과 24·36개월 비교, 줄이는 법 (slug: phone-installment-interest)
+- [x] 유심기변 방법과 자급제·중고폰 선택약정 25% 신청 (slug: usim-swap-guide)
