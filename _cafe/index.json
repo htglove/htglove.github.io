@@ -723,6 +723,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c061_galaxy-s27-ultra-release-date",
+      "keyword": "갤럭시s27울트라 출시일",
+      "type": "출시예정_출시일",
+      "model": "갤럭시s27울트라",
+      "created": "2026-12-08",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c062_iphone-17e-spec",
+      "keyword": "아이폰17e 스펙",
+      "type": "스펙",
+      "model": "아이폰17e",
+      "created": "2026-12-08",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c063_kakaotalk-talkboard",
+      "keyword": "카카오톡 톡보드",
+      "type": "카톡꿀팁",
+      "model": "",
+      "created": "2026-12-08",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
