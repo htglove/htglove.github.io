@@ -7,7 +7,7 @@
 - [x] 대구 (daegu)
 - [x] 인천 (incheon)
 - [x] 대전 (daejeon)
-- [ ] 광주 (gwangju)
+- [x] 광주 (gwangju)
 - [ ] 울산 (ulsan)
 - [ ] 창원 (changwon)
 - [ ] 성남 (seongnam)
