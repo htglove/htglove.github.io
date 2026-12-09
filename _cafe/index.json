@@ -795,6 +795,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c067_galaxy-s26-spec",
+      "keyword": "갤럭시s26 스펙",
+      "type": "스펙",
+      "model": "갤럭시s26",
+      "created": "2026-12-10",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c068_galaxy-s27-pro-spec",
+      "keyword": "갤럭시s27프로 스펙",
+      "type": "출시예정_스펙",
+      "model": "갤럭시s27프로",
+      "created": "2026-12-10",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c069_one-ui-9-update-fail",
+      "keyword": "One UI 9 업데이트 안될때",
+      "type": "안드로이드",
+      "model": "",
+      "created": "2026-12-10",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
