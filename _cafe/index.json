@@ -867,6 +867,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c073_galaxy-s27-pro-price",
+      "keyword": "갤럭시s27프로 가격",
+      "type": "출시예정_가격",
+      "model": "갤럭시s27프로",
+      "created": "2026-12-12",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c074_iphone-17e-vs-iphone-17",
+      "keyword": "아이폰17e vs 아이폰17",
+      "type": "비교",
+      "model": "아이폰17e",
+      "created": "2026-12-12",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c075_windows11-clipboard-history",
+      "keyword": "윈도우11 클립보드 기록",
+      "type": "윈도우",
+      "model": "",
+      "created": "2026-12-12",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
