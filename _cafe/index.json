@@ -903,6 +903,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c076_galaxy-zfold8-ultra-price",
+      "keyword": "갤럭시z폴드8울트라 가격",
+      "type": "가격",
+      "model": "갤럭시z폴드8울트라",
+      "created": "2026-12-13",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c077_iphone-18-pro-vs-iphone-air",
+      "keyword": "아이폰18프로 vs 아이폰에어",
+      "type": "비교",
+      "model": "아이폰18프로",
+      "created": "2026-12-13",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c078_kakaotalk-multi-reaction",
+      "keyword": "카카오톡 리액션 여러개",
+      "type": "카톡꿀팁",
+      "model": "",
+      "created": "2026-12-13",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
