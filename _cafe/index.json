@@ -939,6 +939,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c079_galaxy-a37-price",
+      "keyword": "갤럭시a37 가격",
+      "type": "가격",
+      "model": "갤럭시a37",
+      "created": "2026-12-14",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c080_galaxy-s27-pro-release-date",
+      "keyword": "갤럭시s27프로 출시일",
+      "type": "출시예정_출시일",
+      "model": "갤럭시s27프로",
+      "created": "2026-12-14",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c081_uplus-plus-week",
+      "keyword": "유플러스 플러스위크",
+      "type": "IT뉴스",
+      "model": "",
+      "created": "2026-12-14",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
