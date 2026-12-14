@@ -33,3 +33,4 @@
 - [x] 휴대폰 소액결제 한도 확인·차단과 무단결제 피해 대응 (slug: phone-micropayment-block)
 - [x] 통신 미환급액 조회와 환급 신청, 조회 안 될 때 대처 (slug: telecom-unclaimed-refund)
 - [x] 데이터 쉐어링 요금제 통신 3사 비교와 신청 방법, 테더링과의 차이 (slug: data-sharing-plan)
+- [x] 인터넷 속도 측정 방법과 최저보장속도 미달 시 요금 감면·위약금 없는 해지 (slug: internet-speed-compensation)
