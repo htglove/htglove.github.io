@@ -975,6 +975,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c082_iphone-18-pro-max-usim",
+      "keyword": "아이폰18프로맥스 유심기변",
+      "type": "유심기변",
+      "model": "아이폰18프로맥스",
+      "created": "2026-12-15",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c083_galaxy-zflip8-vs-galaxy-s26",
+      "keyword": "갤럭시z플립8 vs 갤럭시s26",
+      "type": "비교",
+      "model": "갤럭시z플립8",
+      "created": "2026-12-15",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c084_modu-ai-how-to-use",
+      "keyword": "모두의 AI 사용법",
+      "type": "IT뉴스",
+      "model": "",
+      "created": "2026-12-15",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
