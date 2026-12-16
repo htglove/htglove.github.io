@@ -1,7 +1,7 @@
 {
   "note": "PC C:\\autowin 프로그램 자동 업데이트 목록. 파일을 고치면 sha256 갱신.",
   "files": {
-    "cafe_config.json": "5c798351388e128f100aadf9ea382527ee02e92d60ae2c9665b8c20cccf083a8",
+    "cafe_config.json": "01574879d20569565be13744f19794f51cc7ce919a1ec616b7b397cc76c87525",
     "cafe_rank_check.py": "3a75dc1ee53e748fa69ca20dfb483c007be639a81f1386b645816269fcc9395d",
     "cafe_schedule_setup.py": "6e6c5db0e1f756b4bdc12b4d4a4b8f467496a652683e4b40bac9ba2444ff202b",
     "cafe_sync.py": "f6e8ca65d2499b932f230a27a5490050c74a7537324f6a5e0215b182a34c09d3",
