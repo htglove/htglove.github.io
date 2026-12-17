@@ -1083,6 +1083,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c091_galaxy-quantum7-price",
+      "keyword": "갤럭시퀀텀7 가격",
+      "type": "가격",
+      "model": "갤럭시퀀텀7",
+      "created": "2026-12-18",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c092_galaxy-s27-plus-spec",
+      "keyword": "갤럭시s27+ 스펙",
+      "type": "출시예정_스펙",
+      "model": "갤럭시s27+",
+      "created": "2026-12-18",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c093_kakaotalk-quiet-profile-update",
+      "keyword": "카톡 조용히 업데이트",
+      "type": "카톡꿀팁",
+      "model": "",
+      "created": "2026-12-18",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
