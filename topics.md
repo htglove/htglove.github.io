@@ -36,3 +36,4 @@
 - [x] 인터넷 속도 측정 방법과 최저보장속도 미달 시 요금 감면·위약금 없는 해지 (slug: internet-speed-compensation)
 - [x] 휴대폰 일시정지 요금·기간과 군 입대·해외 장기정지, 약정 만료일 영향 (slug: phone-line-suspension)
 - [x] 아이폰 17 가격 싼 곳 가리는 기준 3가지와 오늘 가격 확인 순서 (slug: iphone-17-cheap-place)
+- [x] 아이폰 싸게 사는 법: 사는 방법별 2년 총비용 비교 (slug: buy-iphone-cheap)
