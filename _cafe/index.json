@@ -1119,6 +1119,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c094_galaxy-a37-spec",
+      "keyword": "갤럭시a37 스펙",
+      "type": "스펙",
+      "model": "갤럭시a37",
+      "created": "2026-12-19",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c095_iphone-17e-usim",
+      "keyword": "아이폰17e 유심기변",
+      "type": "유심기변",
+      "model": "아이폰17e",
+      "created": "2026-12-19",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c096_phone-store-hogaeng-tips",
+      "keyword": "휴대폰 호갱 안 당하는 법",
+      "type": "IT뉴스",
+      "model": "",
+      "created": "2026-12-19",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
