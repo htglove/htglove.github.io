@@ -1155,6 +1155,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c097_galaxy-s26-vs-galaxy-s26-plus",
+      "keyword": "갤럭시s26 vs 갤럭시s26+",
+      "type": "비교",
+      "model": "갤럭시s26",
+      "created": "2026-12-20",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c098_galaxy-s27-plus-price",
+      "keyword": "갤럭시s27+ 가격",
+      "type": "출시예정_가격",
+      "model": "갤럭시s27+",
+      "created": "2026-12-20",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c099_windows11-disk-cleanup",
+      "keyword": "윈도우11 용량 정리",
+      "type": "윈도우",
+      "model": "",
+      "created": "2026-12-20",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
