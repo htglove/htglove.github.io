@@ -37,3 +37,4 @@
 - [x] 휴대폰 일시정지 요금·기간과 군 입대·해외 장기정지, 약정 만료일 영향 (slug: phone-line-suspension)
 - [x] 아이폰 17 가격 싼 곳 가리는 기준 3가지와 오늘 가격 확인 순서 (slug: iphone-17-cheap-place)
 - [x] 아이폰 싸게 사는 법: 사는 방법별 2년 총비용 비교 (slug: buy-iphone-cheap)
+- [x] 학생용 아이폰 추천: 중고생·대학생 상황별 기종과 가격 비교 (slug: iphone-for-students)
