@@ -1191,6 +1191,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c100_iphone-17-vs-iphone-air",
+      "keyword": "아이폰17 vs 아이폰에어",
+      "type": "비교",
+      "model": "아이폰17",
+      "created": "2026-12-21",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c101_galaxy-zfold8-ultra-spec",
+      "keyword": "갤럭시z폴드8울트라 스펙",
+      "type": "스펙",
+      "model": "갤럭시z폴드8울트라",
+      "created": "2026-12-21",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c102_galaxy-screen-recording",
+      "keyword": "갤럭시 화면 녹화 방법",
+      "type": "안드로이드",
+      "model": "",
+      "created": "2026-12-21",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
