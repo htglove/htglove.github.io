@@ -1227,6 +1227,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c103_galaxy-quantum7-spec",
+      "keyword": "갤럭시퀀텀7 스펙",
+      "type": "스펙",
+      "model": "갤럭시퀀텀7",
+      "created": "2026-12-22",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c104_galaxy-s27-pro-preorder",
+      "keyword": "갤럭시s27프로 사전예약",
+      "type": "출시예정_사전예약",
+      "model": "갤럭시s27프로",
+      "created": "2026-12-22",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c105_iphone-keyboard-haptic",
+      "keyword": "아이폰 키보드 진동",
+      "type": "iOS",
+      "model": "",
+      "created": "2026-12-22",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
