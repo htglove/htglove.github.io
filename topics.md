@@ -38,3 +38,4 @@
 - [x] 아이폰 17 가격 싼 곳 가리는 기준 3가지와 오늘 가격 확인 순서 (slug: iphone-17-cheap-place)
 - [x] 아이폰 싸게 사는 법: 사는 방법별 2년 총비용 비교 (slug: buy-iphone-cheap)
 - [x] 학생용 아이폰 추천: 중고생·대학생 상황별 기종과 가격 비교 (slug: iphone-for-students)
+- [x] 휴대폰 성지 믿을 만한 곳 고르는 법: 사전승낙·직접 개통·계약서 기재·시세표·운영 이력 기준 (slug: trusted-seongji-guide)
