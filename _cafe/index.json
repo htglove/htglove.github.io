@@ -1263,6 +1263,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c106_iphone-17e-price",
+      "keyword": "아이폰17e 가격",
+      "type": "가격",
+      "model": "아이폰17e",
+      "created": "2026-12-23",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c107_galaxy-s26-ultra-vs-galaxy-s26",
+      "keyword": "갤럭시s26울트라 vs 갤럭시s26",
+      "type": "비교",
+      "model": "갤럭시s26울트라",
+      "created": "2026-12-23",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c108_kakaotalk-photo-caption",
+      "keyword": "카카오톡 사진 설명",
+      "type": "카톡꿀팁",
+      "model": "",
+      "created": "2026-12-23",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
