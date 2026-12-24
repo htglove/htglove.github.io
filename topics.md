@@ -40,3 +40,4 @@
 - [x] 학생용 아이폰 추천: 중고생·대학생 상황별 기종과 가격 비교 (slug: iphone-for-students)
 - [x] 휴대폰 성지 믿을 만한 곳 고르는 법: 사전승낙·직접 개통·계약서 기재·시세표·운영 이력 기준 (slug: trusted-seongji-guide)
 - [x] 아이폰 17 자급제와 통신사 개통 중 어디가 싼가: 지원금·할부·약정 기준 비교 (slug: iphone-17-unlocked-vs-carrier)
+- [x] 아이폰 17 지금 사도 되나, 언제 사야 싼가: 아이폰 18 기본형 출시 보도와 상황별 구매 시기 (slug: iphone-17-buy-now-or-wait)
