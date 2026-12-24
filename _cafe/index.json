@@ -1335,6 +1335,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c112_galaxy-zfold8-ultra-usim",
+      "keyword": "갤럭시z폴드8울트라 유심기변",
+      "type": "유심기변",
+      "model": "갤럭시z폴드8울트라",
+      "created": "2026-12-25",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c113_galaxy-a18-price",
+      "keyword": "갤럭시a18 가격",
+      "type": "가격",
+      "model": "갤럭시a18",
+      "created": "2026-12-25",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c114_phone-change-checklist",
+      "keyword": "폰 바꿀 때 확인할 것",
+      "type": "IT뉴스",
+      "model": "",
+      "created": "2026-12-25",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
