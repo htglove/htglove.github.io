@@ -1407,6 +1407,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c118_galaxy-zflip8-vs-iphone-air",
+      "keyword": "갤럭시z플립8 vs 아이폰에어",
+      "type": "비교",
+      "model": "갤럭시z플립8",
+      "created": "2026-12-27",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c119_galaxy-s27-plus-preorder",
+      "keyword": "갤럭시s27+ 사전예약",
+      "type": "출시예정_사전예약",
+      "model": "갤럭시s27+",
+      "created": "2026-12-27",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c120_galaxy-battery-protection",
+      "keyword": "갤럭시 배터리 보호 설정",
+      "type": "안드로이드",
+      "model": "",
+      "created": "2026-12-27",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
