@@ -1443,6 +1443,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c121_galaxy-a37-usim",
+      "keyword": "갤럭시a37 유심기변",
+      "type": "유심기변",
+      "model": "갤럭시a37",
+      "created": "2026-12-28",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c122_iphone-18-pro-vs-iphone-18-pro-max",
+      "keyword": "아이폰18프로 vs 아이폰18프로맥스",
+      "type": "비교",
+      "model": "아이폰18프로",
+      "created": "2026-12-28",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c123_iphone-storage-full",
+      "keyword": "아이폰 저장공간 부족할때",
+      "type": "iOS",
+      "model": "아이폰",
+      "created": "2026-12-28",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
