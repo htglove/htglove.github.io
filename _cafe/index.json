@@ -1479,6 +1479,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c124_galaxy-a18-spec",
+      "keyword": "갤럭시a18 스펙",
+      "type": "스펙",
+      "model": "갤럭시a18",
+      "created": "2026-12-29",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c125_galaxy-s27-unpacked-date",
+      "keyword": "갤럭시s27 언팩 날짜",
+      "type": "출시예정_출시일",
+      "model": "갤럭시s27",
+      "created": "2026-12-29",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c126_kakaotalk-notification-folder",
+      "keyword": "카카오톡 알림 폴더",
+      "type": "카톡꿀팁",
+      "model": "",
+      "created": "2026-12-29",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
