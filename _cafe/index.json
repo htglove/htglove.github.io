@@ -1515,6 +1515,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c127_iphone-duo-usim",
+      "keyword": "아이폰듀오 유심기변",
+      "type": "유심기변",
+      "model": "아이폰듀오",
+      "created": "2026-12-30",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c128_galaxy-s26-plus-vs-galaxy-s26-ultra",
+      "keyword": "갤럭시s26+ vs 갤럭시s26울트라",
+      "type": "비교",
+      "model": "갤럭시s26+",
+      "created": "2026-12-30",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c129_newyear-message-delay",
+      "keyword": "새해 문자 늦게 갈때",
+      "type": "IT뉴스",
+      "model": "",
+      "created": "2026-12-30",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
