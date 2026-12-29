@@ -1,3 +1,40 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "folder": "b001_anyang-phone-seongji-checklist",
+      "keyword": "안양 휴대폰 성지",
+      "type": "지역성지",
+      "model": "안양",
+      "created": "2026-12-30",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "b002_phone-buy-cheap-qna",
+      "keyword": "휴대폰싸게사는법",
+      "type": "싸게사는법",
+      "model": "",
+      "created": "2026-12-30",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "b003_parcel-smishing-fake-payment",
+      "keyword": "택배 스미싱 문자",
+      "type": "IT뉴스",
+      "model": "",
+      "created": "2026-12-30",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    }
+  ]
 }
