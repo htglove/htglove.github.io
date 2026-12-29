@@ -1,0 +1,10 @@
+{
+  "cafe_url": "https://cafe.naver.com/cutebell",
+  "club_id": "10076763",
+  "boards": ["1248", "1263", "1085"],
+  "count": 3,
+  "window_start": "13:00",
+  "window_end": "16:00",
+  "min_gap_minutes": 45,
+  "avoid": []
+}
