@@ -8,7 +8,7 @@
   ],
   "count": 3,
   "window_start": "09:00",
-  "window_end": "11:50",
+  "window_end": "11:40",
   "min_gap_minutes": 30,
   "avoid": [
     "09:40-10:30"
