@@ -1,7 +1,7 @@
 {
   "note": "PC C:\\autowin_cutebell 프로그램 자동 업데이트 목록. 파일을 고치면 sha256 갱신.",
   "files": {
-    "cafe_config.json": "c892637eb70df1cdcf8b336957907b22acaad5129abbb977636b28d9c5e431e7",
+    "cafe_config.json": "1b937edc0b54793f661a7a67ac71adf4744e7785e17a327406318f847c49ecd5",
     "cafe_sync.py": "fb7888b400b7fa83beb268861a5a0416502be7d662ba9946514401593f84e53c",
     "post_cafe.py": "6eb56146b2077b29419c8a8fa39366195d1f92e7abd7f0e18b431f810158f83d",
     "run_cafe_queue.py": "a91337c71173f4ead41c67bdce891e4ee9c339c9ca2e1ffd52db9671f40f368a",
