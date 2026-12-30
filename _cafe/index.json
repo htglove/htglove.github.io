@@ -1551,6 +1551,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c130_iphone-16-price",
+      "keyword": "아이폰16 가격",
+      "type": "가격",
+      "model": "아이폰16",
+      "created": "2026-12-31",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c131_iphone-18e-release-date",
+      "keyword": "아이폰18e 출시일",
+      "type": "출시예정_출시일",
+      "model": "아이폰18e",
+      "created": "2026-12-31",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c132_windows11-bluetooth-fix",
+      "keyword": "윈도우11 블루투스 안될때",
+      "type": "윈도우",
+      "model": "",
+      "created": "2026-12-31",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
