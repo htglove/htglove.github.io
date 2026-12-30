@@ -35,6 +35,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "b004_uijeongbu-phone-seongji-cases",
+      "keyword": "의정부 핸드폰 성지",
+      "type": "지역성지",
+      "model": "의정부",
+      "created": "2026-12-31",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "b005_parents-phone-cheap-discount",
+      "keyword": "부모님 휴대폰 싸게 바꾸는 법",
+      "type": "싸게사는법",
+      "model": "",
+      "created": "2026-12-31",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "b006_naver-bird-ai-agent",
+      "keyword": "네이버 버드",
+      "type": "IT뉴스",
+      "model": "",
+      "created": "2026-12-31",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
