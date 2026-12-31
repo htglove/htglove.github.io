@@ -71,6 +71,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "b007_cheonan-phone-seongji-online-visit",
+      "keyword": "천안 휴대폰 성지",
+      "type": "지역성지",
+      "model": "천안",
+      "created": "2027-01-01",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "b008_student-phone-cheap-situations",
+      "keyword": "학생 핸드폰 싸게 사는 법",
+      "type": "싸게사는법",
+      "model": "",
+      "created": "2027-01-01",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "b009_sontax-yearend-settlement-prep",
+      "keyword": "손택스 연말정산",
+      "type": "앱꿀팁",
+      "model": "",
+      "created": "2027-01-01",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
