@@ -1587,6 +1587,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c133_galaxy-zfold8-vs-galaxy-zfold8-ultra",
+      "keyword": "갤럭시z폴드8 vs 갤럭시z폴드8울트라",
+      "type": "비교",
+      "model": "갤럭시z폴드8",
+      "created": "2027-01-01",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c134_iphone-air2-release-date",
+      "keyword": "아이폰에어2 출시일",
+      "type": "출시예정_출시일",
+      "model": "아이폰에어2",
+      "created": "2027-01-01",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c135_galaxy-notification-repeat",
+      "keyword": "갤럭시 알림 계속 울릴때",
+      "type": "안드로이드",
+      "model": "갤럭시",
+      "created": "2027-01-01",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
