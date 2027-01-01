@@ -107,6 +107,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "b010_nowon-phone-seongji-price-terms",
+      "keyword": "노원 핸드폰 성지",
+      "type": "지역성지",
+      "model": "노원",
+      "created": "2027-01-02",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "b011_selfphone-mvno-combo-cost",
+      "keyword": "자급제 알뜰폰 조합",
+      "type": "싸게사는법",
+      "model": "",
+      "created": "2027-01-02",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "b012_airpods-reset-by-model",
+      "keyword": "에어팟 초기화 방법",
+      "type": "기기꿀팁",
+      "model": "에어팟",
+      "created": "2027-01-02",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
