@@ -1623,6 +1623,42 @@
         "img1.png",
         "img2.png"
       ]
+    },
+    {
+      "folder": "c136_galaxy-s26-price",
+      "keyword": "갤럭시s26 가격",
+      "type": "가격",
+      "model": "갤럭시s26",
+      "created": "2027-01-02",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c137_galaxy-a18-usim",
+      "keyword": "갤럭시a18 유심기변",
+      "type": "유심기변",
+      "model": "갤럭시a18",
+      "created": "2027-01-02",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
+    },
+    {
+      "folder": "c138_iphone-wifi-fix",
+      "keyword": "아이폰 와이파이 안될때",
+      "type": "iOS",
+      "model": "아이폰",
+      "created": "2027-01-02",
+      "files": [
+        "post.json",
+        "img1.png",
+        "img2.png"
+      ]
     }
   ]
 }
